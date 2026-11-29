@@ -134,7 +134,7 @@ export function Home() {
   return (
     <View style={styles.container}>
       {/* Exibe a imagem do logotipo no topo da tela */}
-      <Image source={require("../assets/logo1.png")} style={styles.logo} />
+      <Image source={require("../../../assets/logo1.png")} style={styles.logo} />
 
       {/* Área do formulário de cadastro de novos produtos */}
       <View style={styles.form}>
