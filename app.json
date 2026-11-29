@@ -22,8 +22,7 @@
       "favicon": "./assets/favicon.png"
     },
     "plugins": [
-      "expo-mail-composer",
-      "expo-status-bar"
+      "expo-mail-composer"
     ]
   }
 }

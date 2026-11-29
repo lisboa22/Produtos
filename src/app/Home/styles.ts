@@ -68,25 +68,4 @@ export const styles = StyleSheet.create({
     color: "#808080",
     textAlign: "center",
   },
-
-  photoButton: {
-    flexDirection: "row",
-    alignItems: "center",
-    justifyContent: "center",
-    gap: 10,
-    paddingVertical: 10,
-    marginBottom: 10,
-  },
-
-  photoPreview: {
-    width: 40,
-    height: 40,
-    borderRadius: 8,
-  },
-
-  photoButtonText: {
-    fontSize: 14,
-    fontWeight: "600",
-    color: "#2C46B1",
-  },
 });
